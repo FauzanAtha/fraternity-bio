@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fraternity | Link Bio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ================= LOADING SCREEN AWAL ================= -->
+  <div id="preloader" class="preloader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-logo">
+        <img src="assets/logo-fraternity.png" alt="Fraternity"
+             onerror="this.style.display='none'; this.parentElement.querySelector('.loader-fallback').style.display='flex';" />
+        <span class="loader-fallback" style="display:none;">FR</span>
+      </div>
+      <h1 class="loader-title">FRATERNITY</h1>
+      <p class="loader-sub">UNITY • STRENGTH • VICTORY</p>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      <p class="loader-percent">0%</p>
+    </div>
+  </div>
+
+  <!-- ================= LOADING SAAT KLIK TOMBOL ================= -->
+  <div id="clickLoader" class="click-loader">
+    <div class="click-loader-box">
+      <div class="spinner"></div>
+      <p id="clickLoaderText">Mengalihkan...</p>
+    </div>
+  </div>
+
+  <!-- ================= BACKGROUND ================= -->
+  <div class="bg-gradient"></div>
+
+  <!-- ================= KONTEN ================= -->
+  <main class="bio-container">
+
+    <!-- PROFIL -->
+    <header class="profile">
+      <div class="avatar-wrapper">
+        <!-- GANTI src di bawah dengan logo kamu -->
+        <img src="assets/logo-fraternity.png" alt="Logo Fraternity" class="avatar"
+             onerror="this.src='https://via.placeholder.com/120/0a1f44/ffffff?text=FR'" />
+      </div>
+      <h1 class="username">@FRATERNITY</h1>
+      <p class="bio-desc">JOIN BE A PART OF FRATERNITY</p>
+    </header>
+
+    <!-- TOMBOL LINK -->
+    <section class="links">
+
+      <!-- 1. WhatsApp Admin -->
+      <a href="https://wa.me/6285773120193" target="_blank" rel="noopener"
+         class="link-btn" data-loader="Membuka WhatsApp Admin...">
+        <span class="btn-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="btn-text">CHAT ADMIN FRATERNITY</span>
+        <span class="btn-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+      </a>
+
+      <!-- 2. Discord -->
+      <a href="https://discord.gg/KaNxjW3YE" target="_blank" rel="noopener"
+         class="link-btn" data-loader="Membuka Discord Server...">
+        <span class="btn-icon"><i class="fa-brands fa-discord"></i></span>
+        <span class="btn-text">GRUP DISCORD</span>
+        <span class="btn-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+      </a>
+
+      <!-- 3. Grup WhatsApp OT -->
+      <a href="https://chat.whatsapp.com/ET0jcZCfjDbJSUT1XOXzxv" target="_blank" rel="noopener"
+         class="link-btn" data-loader="Membuka Grup WhatsApp OT...">
+        <span class="btn-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="btn-text">OT FRATERNITY</span>
+        <span class="btn-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+      </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Fraternity Esport. All Rights Reserved.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
